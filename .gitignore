@@ -1,0 +1,23 @@
+# virtualenv and caches
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# secrets and credentials — never commit these
+.env
+.env.*
+!.env.example
+*service-account*.json
+credentials.json
+client_secret*.json
+*.pem
+
+# runtime CSV fallback (keep the empty data/ directory)
+data/submissions.csv
+data/*.csv
+!data/.gitkeep
